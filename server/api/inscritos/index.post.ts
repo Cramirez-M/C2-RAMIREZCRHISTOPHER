@@ -1,8 +1,8 @@
 export default defineEventHandler(async (event) => {
-    // Leemos el nombre y la ID 
+    // leer el curerpo
     const body = await readBody(event)
 
-    // Le pedimos a Prisma que anote a la persona
+    // anotamos a la persona en la bd
     const nuevaInscripcion = await prisma.inscrito.create({
         data: {
             nombre: body.nombre,

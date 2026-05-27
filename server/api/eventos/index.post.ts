@@ -1,9 +1,9 @@
 
 export default defineEventHandler(async (event) => {
-    // Leemos los datos que nos mandará tu formulario
+    // leemos los datos
     const body = await readBody(event)
 
-    // Le pedimos a Prisma que guarde un nuevo evento
+    // guardamos un nuevo evento
     const nuevoEvento = await prisma.evento.create({
         data: {
             titulo: body.titulo,
